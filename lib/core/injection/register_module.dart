@@ -1,0 +1,12 @@
+import 'package:flutter_appauth/flutter_appauth.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
+import 'package:injectable/injectable.dart';
+
+@module
+abstract class RegisterModule {
+  @lazySingleton
+  FlutterSecureStorage get storage => const FlutterSecureStorage();
+
+  @lazySingleton
+  FlutterAppAuth get appAuth => const FlutterAppAuth();
+}

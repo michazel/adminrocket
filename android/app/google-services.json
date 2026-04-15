@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1067765516937",
+    "project_id": "rocket-14b2c",
+    "storage_bucket": "rocket-14b2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067765516937:android:3f6bf34b6d753ff4ac1458",
+        "android_client_info": {
+          "package_name": "com.example.adminrocket"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1067765516937-2k81p78971hue91ou97krv56sf2rgcjl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQuArpmEntBOrlMK1dL5oYvxo0ml7HcI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1067765516937-2k81p78971hue91ou97krv56sf2rgcjl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
